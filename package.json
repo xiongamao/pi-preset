@@ -1,0 +1,29 @@
+{
+  "name": "@xiongamao/pi-preset",
+  "version": "0.1.0",
+  "description": "Personal Pi package collecting custom extensions, skills, and prompts.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "node scripts/e2e-rpc.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/*.ts",
+      "./node_modules/@xiongamao/pi-win32-no-right-click-paste/extensions/no-right-click-paste.ts"
+    ]
+  },
+  "dependencies": {
+    "@xiongamao/pi-win32-no-right-click-paste": "git+https://github.com/xiongamao/pi-win32-no-right-click-paste.git"
+  }
+}
